@@ -165,3 +165,7 @@ Frontend Development Practice Assignment 3
 No backend or database is required.
 
 All student records are managed using TypeScript and browser localStorage.
+
+Link:
+
+file:///C:/Users/nages/OneDrive/Documents/Training%20Institute%20Student%20Portal/index.html
